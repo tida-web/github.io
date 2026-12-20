@@ -4,12 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vibe-coded builds · Tida's Portfolio</title>
-<meta name="claude:search" content="A page of websites Tida has vibe-coded with AI tools, each shown as a card with a screenshot, what it does, the tools used and a link to visit it. Same cream, brick red and pink snack-shop style as the main portfolio, with hand-drawn sea doodles.">
+<meta name="claude:search" content="A page of websites Tida has vibe-coded with AI tools, each shown as a card with a screenshot, what it does, the tools used and a link to visit it. Same cosy storybook style as the main portfolio: warm grainy paper, wobbly ink outlines, handwritten fonts and hand-drawn sea doodles.">
 <meta name="description" content="Websites Tida has built with AI coding tools.">
-<link rel="preload" href="fonts/intertight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/patrickhand.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/gaegu-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg class="fx" aria-hidden="true" focusable="false"><defs>
+  <filter id="wob" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="wobline" filterUnits="userSpaceOnUse" x="-20" y="-20" width="2400" height="60"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="boil1" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="boil2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="boil3" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs></svg>
 
 <header>
   <nav class="nav wrap" aria-label="Main">
@@ -19,17 +27,19 @@
       <li class="opt"><a href="index.html#tiktok">TikTok</a></li>
       <li class="opt"><a href="builds.html" aria-current="page">Builds</a></li>
       <li class="opt"><a href="Tida-Saw-Resume.pdf" target="_blank" rel="noopener" data-track="click-resume">Resume</a></li>
-      <li><a class="hi" href="#contact">Say hi</a></li>
+      <li><a class="hi inked" href="#contact">Say hi</a></li>
     </ul>
   </nav>
 </header>
 
 <main>
   <section class="phero wrap">
-    <h1>Things I've<br>vibe-coded</h1>
-    <p>Real, working websites I've built by pairing my ideas with AI coding tools.</p>
-    <img class="doodle jelly" src="img/jelly.webp" alt="" width="116" height="124">
-    <img class="doodle angler" src="img/angler.webp" alt="" width="144" height="123">
+    <div class="scene inked">
+      <h1>Things I've<br>vibe-coded</h1>
+      <p>Real, working websites I've built by pairing my ideas with AI coding tools.</p>
+      <img class="doodle jelly" src="img/jelly.webp" alt="" width="116" height="124">
+      <img class="doodle angler" src="img/angler.webp" alt="" width="144" height="123">
+    </div>
   </section>
 
   <section class="sec wrap">
@@ -38,7 +48,7 @@
 </main>
 
 <footer id="contact">
-  <img class="shark" src="img/shark.webp" alt="" width="500" height="300" loading="lazy">
+  <div class="footer-sea"><img class="shark" src="img/shark.webp" alt="" width="500" height="300" loading="lazy"></div>
   <div class="wrap">
     <h2>Say hi!</h2>
     <p>Want something built, or just want to chat? My inbox is always open.</p>
@@ -47,7 +57,7 @@
       <a class="pill" href="mailto:tidasaw29@gmail.com" data-track="click-email">tidasaw29@gmail.com</a>
       <a class="pill" href="Tida-Saw-Resume.pdf" target="_blank" rel="noopener" data-track="click-resume">Resume (PDF)</a>
     </div>
-    <img class="chest" src="img/chest.webp" alt="" width="300" height="218" loading="lazy">
+    <img class="chest boil" src="img/chest.webp" alt="" width="300" height="218" loading="lazy">
     <div class="small"><span>© <span id="yr">2026</span> Tida Saw · keep swimming</span><span class="visits" id="visits" hidden></span></div>
   </div>
 </footer>
@@ -58,17 +68,17 @@
    shot: screenshot in img/ (WebP, ~1200px wide), without .webp. Leave empty for a text tile.
    url: the live site. tools: what you built it with. */
 const B = [
-  {name:"This portfolio", what:"Rebuilt my slow Readymag portfolio as a fast, hand-coded site with visit tracking, styled like a snack shop.", tools:"Claude · HTML · CSS · GoatCounter", url:"index.html", shot:"build-portfolio", tile:"#ff79ab", badge:"You're here"},
-  {name:"More coming soon", what:"New builds land here as I make them.", tools:"", url:"", tile:"#cfeaf0", word:"More<br>treasure<small>coming soon</small>"}
+  {name:"This portfolio", what:"Rebuilt my slow Readymag portfolio as a fast, hand-coded site with visit tracking, drawn in a cosy storybook style.", tools:"Claude · HTML · CSS · GoatCounter", url:"index.html", shot:"build-portfolio", tile:"#e5823a", badge:"You're here"},
+  {name:"More coming soon", what:"New builds land here as I make them.", tools:"", url:"", tile:"#bfe0d6", word:"More<br>treasure<small>coming soon</small>"}
 ];
 /* ============================================= */
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.getElementById("builds").innerHTML = B.map(b => `
   <article class="card">
-    <div class="tile" style="background:${b.tile}">
-      ${b.badge ? `<span class="burst">${esc(b.badge)}</span>` : ""}
-      ${b.shot ? `<img src="img/${b.shot}.webp" alt="Screenshot of ${esc(b.name)}" decoding="async">` : `<div class="word dark">${b.word}</div>`}
+    <div class="tile inked" style="background:${b.tile}">
+      ${b.badge ? `<span class="badge inked">${esc(b.badge)}</span>` : ""}
+      ${b.shot ? `<span class="pic inked"><img src="img/${b.shot}.webp" alt="Screenshot of ${esc(b.name)}" decoding="async"></span>` : `<div class="word dark">${b.word}</div>`}
     </div>
     ${b.tools ? `<div class="meta">${esc(b.tools)}</div>` : `<div class="meta">&nbsp;</div>`}
     <h3>${esc(b.name)}</h3>

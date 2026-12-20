@@ -4,16 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tida's Portfolio</title>
-<meta name="claude:search" content="Tida's marketing portfolio: work experience at Certis, Google, Marina Bay Sands, OCBC Securities and The Original Botak Jones, NTU client projects, TikTok content and vibe-coded websites. Cream page with brick red bold type, pink blob tabs, yellow pill buttons and hand-drawn sea creature doodles, laid out like a snack shop product grid. Fast single page with visit tracking.">
+<meta name="claude:search" content="Tida's marketing portfolio: work experience at Certis, Google, Marina Bay Sands, OCBC Securities and The Original Botak Jones, NTU client projects, TikTok content and vibe-coded websites. Cosy storybook look: warm paper with grain, flat terracotta, orange, mustard and teal colours, wobbly hand-inked outlines, handwritten fonts, and Tida's own hand-drawn sea creature doodles that gently boil and float in an aqua scene panel. Fast single page with visit tracking.">
 <meta name="description" content="Tida Saw: marketing, analytics, SEO and website optimisation. Account Manager at Certis; previously Google, Marina Bay Sands, OCBC Securities and The Original Botak Jones.">
 <meta property="og:title" content="Tida's Portfolio">
 <meta property="og:description" content="Marketing, analytics, SEO and website optimisation. {keep swimming}">
 <meta property="og:image" content="img/title-portfolio.webp">
-<link rel="preload" href="fonts/intertight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/patrickhand.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/gaegu-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/title-portfolio.webp" as="image" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<svg class="fx" aria-hidden="true" focusable="false"><defs>
+  <filter id="wob" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="wobline" filterUnits="userSpaceOnUse" x="-20" y="-20" width="2400" height="60"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="boil1" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="1"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="boil2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="boil3" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+</defs></svg>
 
 <header>
   <nav class="nav wrap" aria-label="Main">
@@ -24,24 +32,26 @@
       <li class="opt"><a href="#tiktok">TikTok</a></li>
       <li class="opt"><a href="builds.html">Builds</a></li>
       <li class="opt"><a href="Tida-Saw-Resume.pdf" target="_blank" rel="noopener" data-track="click-resume">Resume</a></li>
-      <li><a class="hi" href="#contact">Say hi</a></li>
+      <li><a class="hi inked" href="#contact">Say hi</a></li>
     </ul>
   </nav>
 </header>
 
 <main id="top">
   <section class="hero wrap">
-    <h1><img src="img/title-portfolio.webp" alt="Tida's Portfolio" width="959" height="426" fetchpriority="high"></h1>
-    <p class="tag">{keep swimming}</p>
-    <p class="intro">hi! my name is <b>tida</b>. my journey has been an exciting dive into marketing, from Google Ads in Southeast Asia to managing S$25M+ in client contracts at Certis.</p>
-    <p style="margin-top:18px"><a class="pill" href="Tida-Saw-Resume.pdf" target="_blank" rel="noopener" data-track="click-resume" style="min-width:220px">Download my resume</a></p>
-    <img class="doodle jelly" src="img/jelly.webp" alt="" width="116" height="124">
-    <img class="doodle squid" src="img/squid.webp" alt="" width="81" height="121">
-    <img class="doodle angler" src="img/angler.webp" alt="" width="144" height="123">
-    <img class="doodle goldfish" src="img/goldfish.webp" alt="" width="67" height="45">
-    <nav class="tabs" aria-label="Sections">
-      <a href="#work">Work</a><a href="#school">School</a><a href="#tiktok">TikTok</a><a href="builds.html">Builds</a>
-    </nav>
+    <div class="scene inked">
+      <h1><img class="boil" src="img/title-portfolio.webp" alt="Tida's Portfolio" width="959" height="426" fetchpriority="high"></h1>
+      <p class="tag">{keep swimming}</p>
+      <p class="intro">hi! my name is <b>tida</b>. my journey has been an exciting dive into marketing, from Google Ads in Southeast Asia to managing S$25M+ in client contracts at Certis.</p>
+      <p><a class="pill" href="Tida-Saw-Resume.pdf" target="_blank" rel="noopener" data-track="click-resume">Download my resume</a></p>
+      <img class="doodle jelly" src="img/jelly.webp" alt="" width="116" height="124">
+      <img class="doodle squid" src="img/squid.webp" alt="" width="81" height="121">
+      <img class="doodle angler" src="img/angler.webp" alt="" width="144" height="123">
+      <img class="doodle goldfish" src="img/goldfish.webp" alt="" width="67" height="45">
+      <nav class="tabs" aria-label="Sections">
+        <a class="inked" href="#work">Work</a><a class="inked" href="#school">School</a><a class="inked" href="#tiktok">TikTok</a><a class="inked" href="builds.html">Builds</a>
+      </nav>
+    </div>
   </section>
 
   <section class="sec wrap" id="work">
@@ -50,7 +60,7 @@
   </section>
 
   <section class="sec wrap" id="school">
-    <h2>School <img class="grad" src="img/grad.webp" alt="" width="500" height="663" loading="lazy"></h2>
+    <h2>School <img class="grad boil" src="img/grad.webp" alt="" width="500" height="663" loading="lazy"></h2>
     <div class="rule">NTU · Bachelor of Business, Marketing · 2021 – 2024</div>
     <div class="grid" data-sec="school"></div>
   </section>
@@ -72,7 +82,7 @@
   <section class="sec wrap" id="story">
     <h2>My story</h2>
     <div class="about">
-      <div class="me"><img src="img/me.webp" alt="Tida" width="581" height="722" loading="lazy" decoding="async"></div>
+      <div class="me inked"><div class="clip"><img src="img/me.webp" alt="Tida" width="581" height="722" loading="lazy" decoding="async"></div></div>
       <div>
         <p>I'm a B2B marketer turned account manager. I spent a year at Google supporting Google Ads marketing across Southeast Asia, and I'm now a Sales Account Manager at Certis, looking after 13 customer accounts and over S$25M in contracts.</p>
         <p>Before that I graduated from NTU with a Bachelor of Business in Marketing, and interned at Marina Bay Sands, OCBC and The Original Botak Jones.</p>
@@ -87,7 +97,7 @@
 </main>
 
 <footer id="contact">
-  <img class="shark" src="img/shark.webp" alt="" width="500" height="300" loading="lazy">
+  <div class="footer-sea"><img class="shark" src="img/shark.webp" alt="" width="500" height="300" loading="lazy"></div>
   <div class="wrap">
     <h2>Say hi!</h2>
     <p>Open to account management, marketing and digital roles. My inbox is always open.</p>
@@ -96,7 +106,7 @@
       <a class="pill" href="mailto:tidasaw29@gmail.com" data-track="click-email">tidasaw29@gmail.com</a>
       <a class="pill" href="Tida-Saw-Resume.pdf" target="_blank" rel="noopener" data-track="click-resume">Resume (PDF)</a>
     </div>
-    <img class="chest" src="img/chest.webp" alt="" width="300" height="218" loading="lazy">
+    <img class="chest boil" src="img/chest.webp" alt="" width="300" height="218" loading="lazy">
     <div class="small"><span>© <span id="yr">2026</span> Tida Saw · keep swimming</span><span class="visits" id="visits" hidden></span></div>
   </div>
 </footer>
@@ -119,47 +129,47 @@
    gallery: images shown when the card is opened.
    body: [heading, [bullet, bullet...]] pairs. Leave body out for a caption-only card. */
 const P = [
-  {id:"certis", sec:"work", meta:"Certis Group · Apr 2026 – now", title:"Sales Account Manager", badge:"Now!", tile:"#ff79ab", word:"Certis<small>S$25M+ in contracts</small>", wordDark:true,
+  {id:"certis", sec:"work", meta:"Certis Group · Apr 2026 – now", title:"Sales Account Manager", badge:"Now!", tile:"#e3a196", word:"Certis<small>S$25M+ in contracts</small>", wordDark:true,
    body:[["What I do",["Manage 13 government-sector customer accounts at once, covering relationships and pre- and post-sales activities.","Manage contracts worth S$25M+, balancing customer needs, product-unit coordination, quotations and tenders, delivery and commercial priorities.","Secured close to S$1M in ad hoc security contracts within six months by spotting customer opportunities and driving them to close.","Work across Certis' integrated solutions: security, integrated facilities management, and technology and robotics."]]]},
-  {id:"google", sec:"work", meta:"Google Singapore · Apr 2025 – Mar 2026", title:"Digital Marketing Trainee", badge:"69% engagement", tile:"#3f2b96", cover:"google-think",
+  {id:"google", sec:"work", meta:"Google Singapore · Apr 2025 – Mar 2026", title:"Digital Marketing Trainee", badge:"69% engagement", tile:"#2f6f6c", cover:"google-think",
    body:[["Overview",["Supported B2B marketing for Google's advertising business across Southeast Asia, building customer-facing and sales-enablement initiatives with cross-functional teams.","Spearheaded two major advertiser events, Think Travel (best-in-class 69% engagement rate) and the inaugural SEA e-Conomy Sandbox Experience, from ideation to execution.","Led content and stakeholder coordination across three workstreams: case-study speaker scripts, agency and content-owner alignment, and timelines."]],
          ["Proj #1: Think Travel APAC 2025",["Think Travel APAC's objective is to convince travel advertisers that Google & YouTube are the best platforms to advertise on.","Led the Sandbox Experience, designing interactive AI-themed booths with a travel twist to engage attendees.","Managed the Case Studies Talk, including slide and script development, and coordination with client speakers.","Oversaw guest management, crafting event invitations and ensuring a seamless attendee experience."]],
          ["Proj #2: SEA e-Conomy Report",["A yearly report launched with Bain & Temasek. I ran the inaugural Sandbox Experience at its launch."]],
          ["Proj #3: TinTin Campaign, Megasales & Holiday Edition",["Campaign teaching businesses not yet on Google how to use Google Ads to boost sales. I built the sales-enablement materials: social assets, internal newsletters and playbooks."]]],
    gallery:["google-think"]},
-  {id:"mbs", sec:"work", meta:"Marina Bay Sands · Aug – Dec 2024", title:"Ecommerce Digital Marketing Intern", badge:"+15% CTR", tile:"#11655f", cover:"mbs-team1",
+  {id:"mbs", sec:"work", meta:"Marina Bay Sands · Aug – Dec 2024", title:"Ecommerce Digital Marketing Intern", badge:"+15% CTR", tile:"#7a9a3d", cover:"mbs-team1",
    body:[["Responsibilities",["Developed and ran website A/B tests that lifted click-through rate by 15%","Optimised and populated blogs for SEO","Implemented campaign and content updates in Adobe Experience Manager"]],
          ["Notable projects",["Migrated 80+ pages for the MBS website and brand revamp, November 2024"]],
          ["Tools",["Google Analytics 4, Fullstory, Ahrefs, Adobe Experience Manager, Dynamic Yield"]]],
    gallery:["mbs-sake","mbs-team1","mbs-team2"]},
-  {id:"ocbc", sec:"work", meta:"OCBC Singapore · Jan – Aug 2024", title:"Marketing Intern", tile:"#6e0e10", cover:"ocbc-etf",
+  {id:"ocbc", sec:"work", meta:"OCBC Singapore · Jan – Aug 2024", title:"Marketing Intern", tile:"#b9482a", cover:"ocbc-etf",
    body:[["Responsibilities",["Maintained websites using HTML and OpenText, and ran SEO analysis to find ways to improve performance","Managed editorial, advertorial and social content for the Lion-OCBC Securities APAC Financials Dividend Plus ETF launch","Planned end-to-end marketing projects, coordinating agencies and internal teams across events, seminars, video shoots and campaigns","Developed LinkedIn and email marketing content"]],
          ["Notable campaigns",["VOYAGE x Miles campaign","Lion-OCBC Securities APAC Financials Dividend Plus ETF launch","OCBC Cycle 2024: CFS Partners' Race","Scripted and produced the \"What to do with your bonus money?\" video"]]],
    gallery:["ocbc-bonus","ocbc-etf"]},
-  {id:"botak", sec:"work", meta:"The Original Botak Jones", title:"Marketing Intern", badge:"+48% followers", tile:"#fdeec4", cover:"botak-dawgs",
+  {id:"botak", sec:"work", meta:"The Original Botak Jones", title:"Marketing Intern", badge:"+48% followers", tile:"#e9b949", cover:"botak-dawgs",
    body:[["Responsibilities",["Ideated and produced social content","Managed paid media","Launched promotional tactics to boost sales"]],
          ["Achievements",["Achieved a 48% increase in followers in 6 months","Introduced and launched short-form video content on Instagram Reels and TikTok"]]],
    gallery:["botak-dawgs","botak-promo"]},
 
-  {id:"tiffany", sec:"school", meta:"Individual project · 2024", title:"Tiffany & Co.", badge:"Top 3", tile:"#cfeaf0", cover:"tiffany-cover",
+  {id:"tiffany", sec:"school", meta:"Individual project · 2024", title:"Tiffany & Co.", badge:"Top 3", tile:"#bfe0d6", cover:"tiffany-cover",
    body:[["The challenge",["How can Tiffany & Co. be the leading luxury jewellery brand for Gen Z?"]],
          ["The strategy",["Through AI-driven website experiences, user-generated campaigns, and transparent storytelling about craftsmanship and sustainability, the plan transforms Tiffany from a traditional heritage brand into a modern symbol of individuality and milestone celebration for the next generation."]],
          ["The result",["Top 3 finalist, presented to the client team. Grade A+"]]],
    gallery:["tiffany-store"]},
-  {id:"cartier", sec:"school", meta:"Strategic Brand Management · 2023", title:"Cartier", badge:"3rd place", pink:true, tile:"#f8d3e6", cover:"cartier-cover",
+  {id:"cartier", sec:"school", meta:"Strategic Brand Management · 2023", title:"Cartier", badge:"3rd place", pink:true, tile:"#e3a196", cover:"cartier-cover",
    body:[["The challenge",["How can Cartier dominate the female luxury watch scene?"]],
          ["The strategy",["Position Cartier as the go-to luxury watch brand for women by localising its storytelling, modernising digital touchpoints and leveraging emotional empowerment campaigns. Through website personalisation, TikTok storytelling and events celebrating women's achievements, the plan shifts perceptions of Cartier from a jewellery brand to a symbol of female success and timeless sophistication in watchmaking."]],
          ["The result",["3rd place overall. Grade A-"]]],
    gallery:["cartier-team"]},
-  {id:"accenture", sec:"school", meta:"Accenture Innovation Challenge 2023", title:"Reality Rewired", badge:"Top 8", tile:"#d7f3e6", cover:"reality-rewired",
+  {id:"accenture", sec:"school", meta:"Accenture Innovation Challenge 2023", title:"Reality Rewired", badge:"Top 8", tile:"#c9d79a", cover:"reality-rewired",
    body:[["The brief",["A 2-week event to build an innovation mindset. The 2023 theme: how might we help the travel and hospitality industry reduce carbon emissions?"]],
          ["Our idea",["Use existing cultural and nature-based sites in Singapore to create an eco-friendly, tech-driven tourism experience with AR/VR storytelling and cycling trails around Lim Chu Kang. It encourages local exploration, eco-conscious mobility and digital tourism, reducing reliance on carbon-intensive transport while revitalising rural attractions."]],
          ["The result",["Semi-finalist (Top 8) among 100+ teams from universities across Singapore"]]],
    gallery:["accenture-team","reality-rewired"]},
 
-  {id:"food", sec:"tiktok", meta:"TikTok · Food", title:"@nomstate", badge:"Grown from 0", tile:"#fdeec4", cover:"nomstate", round:true, link:"https://www.tiktok.com/@nomstate",
+  {id:"food", sec:"tiktok", meta:"TikTok · Food", title:"@nomstate", badge:"Grown from 0", tile:"#e9b949", cover:"nomstate", round:true, link:"https://www.tiktok.com/@nomstate",
    body:[["What I do",["Started, grew and manage @nomstate, my own food account on TikTok.","Plan, film, edit and post short-form food content.","Track what performs and use it to shape the next videos."]]]},
-  {id:"invites", sec:"tiktok", meta:"TikTok · Coming soon", title:"Wedding invite designs", badge:"Coming soon", pink:true, tile:"#f8d3e6", word:"You're<br>invited<small>wedding invite designs</small>", wordDark:true, link:"",
+  {id:"invites", sec:"tiktok", meta:"TikTok · Coming soon", title:"Wedding invite designs", badge:"Coming soon", pink:true, tile:"#e3a196", word:"You're<br>invited<small>wedding invite designs</small>", wordDark:true, link:"",
    cap:"A new account where I design wedding invitations. Launching soon."}
 ];
 /* =========================================== */
@@ -170,9 +180,9 @@ const img = (n, eager) => `<img src="img/${n}.webp" alt="" ${eager ? "" : 'loadi
 document.querySelectorAll(".grid").forEach(g => {
   g.innerHTML = P.filter(p => p.sec === g.dataset.sec).map(p => `
     <article class="card">
-      <div class="tile" style="background:${p.tile}">
-        ${p.badge ? `<span class="burst${p.pink ? " pink" : ""}">${esc(p.badge)}</span>` : ""}
-        ${p.cover ? img(p.cover, p.sec === "work").replace("<img ", p.round ? '<img class="round" ' : "<img ") : `<div class="word${p.wordDark ? " dark" : ""}">${p.word}</div>`}
+      <div class="tile inked" style="background:${p.tile}">
+        ${p.badge ? `<span class="badge inked${p.pink ? " pink" : ""}">${esc(p.badge)}</span>` : ""}
+        ${p.cover ? `<span class="pic inked${p.round ? " round" : ""}">${img(p.cover, p.sec === "work")}</span>` : `<div class="word${p.wordDark ? " dark" : ""}">${p.word}</div>`}
       </div>
       <div class="meta">${esc(p.meta)}</div>
       <h3 title="${esc(p.title)}">${esc(p.title)}</h3>
